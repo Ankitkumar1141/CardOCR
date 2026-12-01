@@ -2,7 +2,7 @@
 
 CardOCR is a credit/debit card number detection application built using **Python, OpenCV, and Streamlit**. It uses image processing, morphological operations, and OCR-A template matching to identify and extract card numbers from input images.
 
-The project follows a modular, production-structured architecture, separating the frontend, OCR processing pipeline, configuration, utilities, and tests while preserving the core template-matching algorithm from the original [Template_Matching_OCR](https://github.com/flick-23/Template_Matching_OCR) project.
+The project follows a modular, production-structured architecture, separating the frontend, OCR processing pipeline, configuration, utilities, and tests for reliable card number detection and visualization.
 
 ## Features
 
